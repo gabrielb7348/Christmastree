@@ -1,0 +1,67 @@
+@import url('https://googleapis.com');
+body {
+    background: #260829;
+    color: rgb(255, 187, 252);
+    text-align: center;
+    font-size: 18px;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: 'Cherry Cream Soda', cursive, sans-serif;
+}
+
+#count{
+    font-size: 24px;
+}
+
+/* Buttons */
+button {
+    background-color: #2D8C1E;
+    font-family: 'Cherry Cream Soda', cursive, sans-serif;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 25px;
+}
+
+button:hover {
+    background-color: #2D8C1E;
+}
+
+button:active {
+    background-color: #94be8d;
+}
+
+/*Tree*/
+#tree {
+    position: relative;
+    width: fit-content;
+    margin: 16px auto;
+}
+
+#treeImg {
+    display: block;
+    width: 390px;
+    max-width: 400vw;
+    height: auto;
+}
+
+/*Gifts*/
+.gift {
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+
+.gift:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+}
+
+#tree.placing .gift {
+    pointer-events: none;
+}
