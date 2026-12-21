@@ -16,6 +16,36 @@
     <div id="tree">
         <img id="treeImg" src="Resources/tree.png" alt="christmas tree">
     </div>
-</body>
 
+<dialog id="writeBox">
+    <form id="form">
+        <h2>gimme gift >:]</h2>
+
+        <p>pick a gift:</p>
+        <div id="picker">
+            <label><input type="radio" name="gift" value="pinkgift.png" checked><img src="Resources/pinkgift.png" alt="Pink gift"></label>
+            <label><input type="radio" name="gift" value="redgift.png"><img src="Resources/redgift.png" alt="Red gift"></label>
+            <label><input type="radio" name="gift" value="bluegift.png"><img src="Resources/bluegift.png" alt="Blue gift"></label>
+            <label><input type="radio" name="gift" value="candycane.png"><img src="Resources/candycane.webp" alt="Candy cane"></label>
+
+        </div>
+
+        <label for="nameInput">your name</label>
+        <input id="nameInput" type="text" maxlength="30" required>
+
+        <label for="messageInput">your message</label>
+        <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
+
+        <p class="note">everyone can read your message! :]</p>
+
+        <button type="submit">upload your gift to the tree :p</button>
+        <button type="button" id="formCancel" class="outline">cancel :(</button>
+    </form>
+</dialog>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+<script src="script.js"></script>
+
+</body>
 </html>
